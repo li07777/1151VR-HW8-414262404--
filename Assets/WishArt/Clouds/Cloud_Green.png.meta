@@ -1,0 +1,1601 @@
+fileFormatVersion: 2
+guid: 432d00f8a50742b488026f5f1ba39ed1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8683699815237804137
+    second: Cloud_Green_0
+  - first:
+      213: 5078418123943496247
+    second: Cloud_Green_1
+  - first:
+      213: 3586483911349674428
+    second: Cloud_Green_2
+  - first:
+      213: 8510338666286959559
+    second: Cloud_Green_3
+  - first:
+      213: -7217968240430753769
+    second: Cloud_Green_4
+  - first:
+      213: 5523929736482383184
+    second: Cloud_Green_5
+  - first:
+      213: 8615537645211748575
+    second: Cloud_Green_6
+  - first:
+      213: -1109005151732110699
+    second: Cloud_Green_7
+  - first:
+      213: -2532148588698842812
+    second: Cloud_Green_8
+  - first:
+      213: 271154422533656298
+    second: Cloud_Green_9
+  - first:
+      213: 1254090792928866889
+    second: Cloud_Green_10
+  - first:
+      213: -4939549966482202378
+    second: Cloud_Green_11
+  - first:
+      213: 6691047997294731171
+    second: Cloud_Green_12
+  - first:
+      213: 5214178462170694327
+    second: Cloud_Green_13
+  - first:
+      213: -8654689234566680960
+    second: Cloud_Green_14
+  - first:
+      213: 3438793851908923876
+    second: Cloud_Green_15
+  - first:
+      213: -4841843494410050250
+    second: Cloud_Green_16
+  - first:
+      213: -7257142813584102741
+    second: Cloud_Green_17
+  - first:
+      213: -2073494868820954707
+    second: Cloud_Green_18
+  - first:
+      213: 999277741276543723
+    second: Cloud_Green_19
+  - first:
+      213: 7202222050051562972
+    second: Cloud_Green_20
+  - first:
+      213: -3373601446829833805
+    second: Cloud_Green_21
+  - first:
+      213: 7320999265784319235
+    second: Cloud_Green_22
+  - first:
+      213: 1847940554890112763
+    second: Cloud_Green_23
+  - first:
+      213: -6026274988519863219
+    second: Cloud_Green_24
+  - first:
+      213: 4774174577055948015
+    second: Cloud_Green_25
+  - first:
+      213: -7870567935773413061
+    second: Cloud_Green_26
+  - first:
+      213: 6645198129008438268
+    second: Cloud_Green_27
+  - first:
+      213: 5782875941749121630
+    second: Cloud_Green_28
+  - first:
+      213: -5382594300524491811
+    second: Cloud_Green_29
+  - first:
+      213: 1992556204307885324
+    second: Cloud_Green_30
+  - first:
+      213: 6926434628856292723
+    second: Cloud_Green_31
+  - first:
+      213: -4381828455184969949
+    second: Cloud_Green_32
+  - first:
+      213: -6018070486531239928
+    second: Cloud_Green_33
+  - first:
+      213: -3669455577568314124
+    second: Cloud_Green_34
+  - first:
+      213: -6560352982526158209
+    second: Cloud_Green_35
+  - first:
+      213: 124076168375621813
+    second: Cloud_Green_36
+  - first:
+      213: -2531037977967330779
+    second: Cloud_Green_37
+  - first:
+      213: 1270622916325073770
+    second: Cloud_Green_38
+  - first:
+      213: -2375912524215021911
+    second: Cloud_Green_39
+  - first:
+      213: -9043832768961197401
+    second: Cloud_Green_40
+  - first:
+      213: 394755849246238171
+    second: Cloud_Green_41
+  - first:
+      213: 6018347691598842854
+    second: Cloud_Green_42
+  - first:
+      213: 7411365129917612251
+    second: Cloud_Green_43
+  - first:
+      213: -8608171335924638783
+    second: Cloud_Green_44
+  - first:
+      213: -1547502829664194570
+    second: Cloud_Green_45
+  - first:
+      213: 6992931511429275730
+    second: Cloud_Green_46
+  - first:
+      213: 3677930942095776996
+    second: Cloud_Green_47
+  - first:
+      213: -1714168475825057084
+    second: Cloud_Green_48
+  - first:
+      213: 3607774256888115740
+    second: Cloud_Green_49
+  - first:
+      213: 7567437815724577677
+    second: Cloud_Green_50
+  - first:
+      213: -2404212972159082989
+    second: Cloud_Green_51
+  - first:
+      213: -7245844555507734692
+    second: Cloud_Green_52
+  - first:
+      213: -96739051426434994
+    second: Cloud_Green_53
+  - first:
+      213: 9171914042950694867
+    second: Cloud_Green_54
+  - first:
+      213: -4399311755990767915
+    second: Cloud_Green_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 500
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cloud_Green_0
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1196
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f10a8b60d4d7780800000000000000
+      internalID: -8683699815237804137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_1
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1181
+        width: 106
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ace8a806a2a7640800000000000000
+      internalID: 5078418123943496247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_2
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 983
+        width: 366
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1a6a88d10c5c130800000000000000
+      internalID: 3586483911349674428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_3
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1213
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb4e426debca1670800000000000000
+      internalID: 8510338666286959559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_4
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1199
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718d215b020a4db90800000000000000
+      internalID: -7217968240430753769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_5
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1203
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055ef3b04d0f8ac40800000000000000
+      internalID: 5523929736482383184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1156
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd80adb57d9809770800000000000000
+      internalID: 8615537645211748575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_7
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1116
+        width: 88
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59aede4b0b50c90f0800000000000000
+      internalID: -1109005151732110699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_8
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1173
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449491446400cdcd0800000000000000
+      internalID: -2532148588698842812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_9
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1158
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee056ab28553c300800000000000000
+      internalID: 271154422533656298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_10
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1108
+        width: 92
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942fc948eec676110800000000000000
+      internalID: 1254090792928866889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_11
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1064
+        width: 90
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f02981f971337bb0800000000000000
+      internalID: -4939549966482202378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_12
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1082
+        width: 52
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af57dde3b06bdc50800000000000000
+      internalID: 6691047997294731171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_13
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1124
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b24d297fab7c5840800000000000000
+      internalID: 5214178462170694327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_14
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1126
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e6144eefd54e780800000000000000
+      internalID: -8654689234566680960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_15
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1010
+        width: 89
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e124dee9cc09bf20800000000000000
+      internalID: 3438793851908923876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_16
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1082
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63527a9bef05eccb0800000000000000
+      internalID: -4841843494410050250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_17
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1098
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa6a00af03794b90800000000000000
+      internalID: -7257142813584102741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_18
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1006
+        width: 138
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1f45417677933e0800000000000000
+      internalID: -2073494868820954707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1069
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea3eb0bfc52edd00800000000000000
+      internalID: 999277741276543723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_20
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 964
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd1fc6abce63f360800000000000000
+      internalID: 7202222050051562972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_21
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 286
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1c6f3bb5f8e21d0800000000000000
+      internalID: -3373601446829833805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_22
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 152
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d48fd3b0a699560800000000000000
+      internalID: 7320999265784319235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_23
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 148
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe6344d42435a910800000000000000
+      internalID: 1847940554890112763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_24
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 93
+        width: 43
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cc37693de5e5ca0800000000000000
+      internalID: -6026274988519863219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_25
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 143
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecde11bb76414240800000000000000
+      internalID: 4774174577055948015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_26
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 151
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3175a7992026c290800000000000000
+      internalID: -7870567935773413061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_27
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 132
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb63a59d7c783c50800000000000000
+      internalID: 6645198129008438268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_28
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 138
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52eb10b707e04050800000000000000
+      internalID: 5782875941749121630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_29
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 134
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb023b700f2d45b0800000000000000
+      internalID: -5382594300524491811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_30
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 134
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0da5c09f4bf6ab10800000000000000
+      internalID: 1992556204307885324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_31
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 94
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375a1fcd893af1060800000000000000
+      internalID: 6926434628856292723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_32
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 73
+        width: 90
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f40066c3e9033c0800000000000000
+      internalID: -4381828455184969949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_33
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 115
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8001b0117c48b7ca0800000000000000
+      internalID: -6018070486531239928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_34
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 111
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcf6f30899731dc0800000000000000
+      internalID: -3669455577568314124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_35
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 114
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a9a5b78b1f4f4a0800000000000000
+      internalID: -6560352982526158209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_36
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 111
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8de152e9ec8b100800000000000000
+      internalID: 124076168375621813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_37
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 111
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52afb3a7e52ffdcd0800000000000000
+      internalID: -2531037977967330779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_38
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 76
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63e6037fc822a110800000000000000
+      internalID: 1270622916325073770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_39
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 94
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae03c8b520170fd0800000000000000
+      internalID: -2375912524215021911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_40
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 82
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aac70e430add7280800000000000000
+      internalID: -9043832768961197401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_41
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 84
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd564577a547a7500800000000000000
+      internalID: 394755849246238171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_42
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 79
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb8a84c657758350800000000000000
+      internalID: 6018347691598842854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_43
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 61
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0c47d81557ad660800000000000000
+      internalID: 7411365129917612251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_44
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 79
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb138c27c1a98880800000000000000
+      internalID: -8608171335924638783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_45
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 35
+        width: 70
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff24fc106a268ae0800000000000000
+      internalID: -1547502829664194570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_46
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 81
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250a065d822eb0160800000000000000
+      internalID: 6992931511429275730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_47
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 73
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec590094b2aa0330800000000000000
+      internalID: 3677930942095776996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_48
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 79
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c256417adc0638e0800000000000000
+      internalID: -1714168475825057084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_49
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 47
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c127d936293611230800000000000000
+      internalID: 3607774256888115740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_50
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 53
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d831f127990f40960800000000000000
+      internalID: 7567437815724577677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_51
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 62
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e52163a0582aed0800000000000000
+      internalID: -2404212972159082989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_52
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 62
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57634354c6917b90800000000000000
+      internalID: -7245844555507734692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_53
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 33
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40b1d3685058aef0800000000000000
+      internalID: -96739051426434994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_54
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 31
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d73e782a3f294f70800000000000000
+      internalID: 9171914042950694867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Green_55
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 37
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d668f7344182f2c0800000000000000
+      internalID: -4399311755990767915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cloud_Green_0: -8683699815237804137
+      Cloud_Green_1: 5078418123943496247
+      Cloud_Green_10: 1254090792928866889
+      Cloud_Green_11: -4939549966482202378
+      Cloud_Green_12: 6691047997294731171
+      Cloud_Green_13: 5214178462170694327
+      Cloud_Green_14: -8654689234566680960
+      Cloud_Green_15: 3438793851908923876
+      Cloud_Green_16: -4841843494410050250
+      Cloud_Green_17: -7257142813584102741
+      Cloud_Green_18: -2073494868820954707
+      Cloud_Green_19: 999277741276543723
+      Cloud_Green_2: 3586483911349674428
+      Cloud_Green_20: 7202222050051562972
+      Cloud_Green_21: -3373601446829833805
+      Cloud_Green_22: 7320999265784319235
+      Cloud_Green_23: 1847940554890112763
+      Cloud_Green_24: -6026274988519863219
+      Cloud_Green_25: 4774174577055948015
+      Cloud_Green_26: -7870567935773413061
+      Cloud_Green_27: 6645198129008438268
+      Cloud_Green_28: 5782875941749121630
+      Cloud_Green_29: -5382594300524491811
+      Cloud_Green_3: 8510338666286959559
+      Cloud_Green_30: 1992556204307885324
+      Cloud_Green_31: 6926434628856292723
+      Cloud_Green_32: -4381828455184969949
+      Cloud_Green_33: -6018070486531239928
+      Cloud_Green_34: -3669455577568314124
+      Cloud_Green_35: -6560352982526158209
+      Cloud_Green_36: 124076168375621813
+      Cloud_Green_37: -2531037977967330779
+      Cloud_Green_38: 1270622916325073770
+      Cloud_Green_39: -2375912524215021911
+      Cloud_Green_4: -7217968240430753769
+      Cloud_Green_40: -9043832768961197401
+      Cloud_Green_41: 394755849246238171
+      Cloud_Green_42: 6018347691598842854
+      Cloud_Green_43: 7411365129917612251
+      Cloud_Green_44: -8608171335924638783
+      Cloud_Green_45: -1547502829664194570
+      Cloud_Green_46: 6992931511429275730
+      Cloud_Green_47: 3677930942095776996
+      Cloud_Green_48: -1714168475825057084
+      Cloud_Green_49: 3607774256888115740
+      Cloud_Green_5: 5523929736482383184
+      Cloud_Green_50: 7567437815724577677
+      Cloud_Green_51: -2404212972159082989
+      Cloud_Green_52: -7245844555507734692
+      Cloud_Green_53: -96739051426434994
+      Cloud_Green_54: 9171914042950694867
+      Cloud_Green_55: -4399311755990767915
+      Cloud_Green_6: 8615537645211748575
+      Cloud_Green_7: -1109005151732110699
+      Cloud_Green_8: -2532148588698842812
+      Cloud_Green_9: 271154422533656298
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

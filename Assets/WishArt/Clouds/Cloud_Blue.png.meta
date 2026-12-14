@@ -1,0 +1,899 @@
+fileFormatVersion: 2
+guid: 0162bccdc44d2a642a1ab47a985abe6c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5448302995328006530
+    second: Cloud_Blue_0
+  - first:
+      213: 6945727589847360678
+    second: Cloud_Blue_1
+  - first:
+      213: 8829984054856120256
+    second: Cloud_Blue_2
+  - first:
+      213: 1309526833752956904
+    second: Cloud_Blue_3
+  - first:
+      213: -7987009704733894089
+    second: Cloud_Blue_4
+  - first:
+      213: -102620281575013939
+    second: Cloud_Blue_5
+  - first:
+      213: 1392620915092675803
+    second: Cloud_Blue_6
+  - first:
+      213: -8761900466157407473
+    second: Cloud_Blue_7
+  - first:
+      213: -3034262790193604999
+    second: Cloud_Blue_8
+  - first:
+      213: 4675761254611557672
+    second: Cloud_Blue_9
+  - first:
+      213: -6263221217700443859
+    second: Cloud_Blue_10
+  - first:
+      213: 8967046506919643846
+    second: Cloud_Blue_11
+  - first:
+      213: 4517360065828974118
+    second: Cloud_Blue_12
+  - first:
+      213: -4057972182828961731
+    second: Cloud_Blue_13
+  - first:
+      213: 5320190147601027008
+    second: Cloud_Blue_14
+  - first:
+      213: -7735656208280094154
+    second: Cloud_Blue_15
+  - first:
+      213: 7393220744078067159
+    second: Cloud_Blue_16
+  - first:
+      213: 5136373323377272064
+    second: Cloud_Blue_17
+  - first:
+      213: 7485381386757551566
+    second: Cloud_Blue_18
+  - first:
+      213: -5013725998994130614
+    second: Cloud_Blue_19
+  - first:
+      213: 380076886128287936
+    second: Cloud_Blue_20
+  - first:
+      213: -2154761776441369873
+    second: Cloud_Blue_21
+  - first:
+      213: 5395489852109417867
+    second: Cloud_Blue_22
+  - first:
+      213: 2289120687715844244
+    second: Cloud_Blue_23
+  - first:
+      213: 6339591244210937676
+    second: Cloud_Blue_24
+  - first:
+      213: 674063235108686674
+    second: Cloud_Blue_25
+  - first:
+      213: 2743224365694694062
+    second: Cloud_Blue_26
+  - first:
+      213: -7559364381092149984
+    second: Cloud_Blue_27
+  - first:
+      213: -3682865142692321601
+    second: Cloud_Blue_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 500
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cloud_Blue_0
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1076
+        width: 120
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289f83935b24c9b40800000000000000
+      internalID: 5448302995328006530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_1
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1118
+        width: 143
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a46b73617e246060800000000000000
+      internalID: 6945727589847360678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_2
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1030
+        width: 286
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7ff02f6b76a8a70800000000000000
+      internalID: 8829984054856120256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 1235
+        height: 1058
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efdfa597bf5c2210800000000000000
+      internalID: 1309526833752956904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_4
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1068
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a1db39df0782190800000000000000
+      internalID: -7987009704733894089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_5
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1067
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc188f9c56b639ef0800000000000000
+      internalID: -102620281575013939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_6
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 883
+        width: 188
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcd0e60855935310800000000000000
+      internalID: 1392620915092675803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_7
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 939
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03bb55d2f9776680800000000000000
+      internalID: -8761900466157407473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_8
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 937
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976135b811224e5d0800000000000000
+      internalID: -3034262790193604999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 156
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d18ab7614a3e040800000000000000
+      internalID: 4675761254611557672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_10
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 140
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2986498c719419a0800000000000000
+      internalID: -6263221217700443859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_11
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 95
+        width: 44
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca4a51e949517c70800000000000000
+      internalID: 8967046506919643846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_12
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 150
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e654ebb03e0be30800000000000000
+      internalID: 4517360065828974118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_13
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 146
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30301ebccf2fa7c0800000000000000
+      internalID: -4057972182828961731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_14
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 128
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfca4d60cc15d940800000000000000
+      internalID: 5320190147601027008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_15
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 111
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a7be0f9ad65a490800000000000000
+      internalID: -7735656208280094154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_16
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 124
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d582d4881ff99660800000000000000
+      internalID: 7393220744078067159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 101
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005e1bde250184740800000000000000
+      internalID: 5136373323377272064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_18
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5310646ba61e760800000000000000
+      internalID: 7485381386757551566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_19
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 101
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4970dc84caab6ab0800000000000000
+      internalID: -5013725998994130614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_20
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 73
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c063090aed464500800000000000000
+      internalID: 380076886128287936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_21
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea5f9ba49fb812e0800000000000000
+      internalID: -2154761776441369873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_22
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 98
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8de4381f61a0ea40800000000000000
+      internalID: 5395489852109417867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_23
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 85
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4900d4f132794cf10800000000000000
+      internalID: 2289120687715844244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_24
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 91
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f9e54e5a0caf750800000000000000
+      internalID: 6339591244210937676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_25
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 67
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25bcdc4e0f0ca5900800000000000000
+      internalID: 674063235108686674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_26
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 57
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2bd60c604e11620800000000000000
+      internalID: 2743224365694694062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_27
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 47
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0250349852eb71790800000000000000
+      internalID: -7559364381092149984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloud_Blue_28
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 40
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6e7265aa5d3ecc0800000000000000
+      internalID: -3682865142692321601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cloud_Blue_0: 5448302995328006530
+      Cloud_Blue_1: 6945727589847360678
+      Cloud_Blue_10: -6263221217700443859
+      Cloud_Blue_11: 8967046506919643846
+      Cloud_Blue_12: 4517360065828974118
+      Cloud_Blue_13: -4057972182828961731
+      Cloud_Blue_14: 5320190147601027008
+      Cloud_Blue_15: -7735656208280094154
+      Cloud_Blue_16: 7393220744078067159
+      Cloud_Blue_17: 5136373323377272064
+      Cloud_Blue_18: 7485381386757551566
+      Cloud_Blue_19: -5013725998994130614
+      Cloud_Blue_2: 8829984054856120256
+      Cloud_Blue_20: 380076886128287936
+      Cloud_Blue_21: -2154761776441369873
+      Cloud_Blue_22: 5395489852109417867
+      Cloud_Blue_23: 2289120687715844244
+      Cloud_Blue_24: 6339591244210937676
+      Cloud_Blue_25: 674063235108686674
+      Cloud_Blue_26: 2743224365694694062
+      Cloud_Blue_27: -7559364381092149984
+      Cloud_Blue_28: -3682865142692321601
+      Cloud_Blue_3: 1309526833752956904
+      Cloud_Blue_4: -7987009704733894089
+      Cloud_Blue_5: -102620281575013939
+      Cloud_Blue_6: 1392620915092675803
+      Cloud_Blue_7: -8761900466157407473
+      Cloud_Blue_8: -3034262790193604999
+      Cloud_Blue_9: 4675761254611557672
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1523 @@
+fileFormatVersion: 2
+guid: 3316a8443f365e449873e950bbbeac1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1923063784600592956
+    second: CLOUD1_0
+  - first:
+      213: -4689544956239217435
+    second: CLOUD1_1
+  - first:
+      213: -4804634091796820211
+    second: CLOUD1_2
+  - first:
+      213: 6384092011511400701
+    second: CLOUD1_3
+  - first:
+      213: 8926039459120681553
+    second: CLOUD1_4
+  - first:
+      213: -2598965748253209924
+    second: CLOUD1_5
+  - first:
+      213: -4759645669748133737
+    second: CLOUD1_6
+  - first:
+      213: -1921173133629306828
+    second: CLOUD1_7
+  - first:
+      213: 1899788694692189793
+    second: CLOUD1_8
+  - first:
+      213: -2479973440218052329
+    second: CLOUD1_9
+  - first:
+      213: 7664896680819036802
+    second: CLOUD1_10
+  - first:
+      213: -1558533442689060598
+    second: CLOUD1_11
+  - first:
+      213: 8252711732474492693
+    second: CLOUD1_12
+  - first:
+      213: -7672484014669880241
+    second: CLOUD1_13
+  - first:
+      213: -5454187641717201136
+    second: CLOUD1_14
+  - first:
+      213: -176763273023167523
+    second: CLOUD1_15
+  - first:
+      213: -7263996665169857261
+    second: CLOUD1_16
+  - first:
+      213: 2079807650230068335
+    second: CLOUD1_17
+  - first:
+      213: -7508725628006087358
+    second: CLOUD1_18
+  - first:
+      213: -3930346532864279876
+    second: CLOUD1_19
+  - first:
+      213: 5183631518361821189
+    second: CLOUD1_20
+  - first:
+      213: 1195774573122955760
+    second: CLOUD1_21
+  - first:
+      213: -7712155073843825137
+    second: CLOUD1_22
+  - first:
+      213: -2540763239064391046
+    second: CLOUD1_23
+  - first:
+      213: -4092197319509882652
+    second: CLOUD1_24
+  - first:
+      213: 2798770041431872260
+    second: CLOUD1_25
+  - first:
+      213: -7891866880789721130
+    second: CLOUD1_26
+  - first:
+      213: -7863757186467762302
+    second: CLOUD1_27
+  - first:
+      213: -6131639543535459457
+    second: CLOUD1_28
+  - first:
+      213: -4243735001054240770
+    second: CLOUD1_29
+  - first:
+      213: -4339848561728977658
+    second: CLOUD1_30
+  - first:
+      213: -1433730228052980622
+    second: CLOUD1_31
+  - first:
+      213: 491804492470955740
+    second: CLOUD1_32
+  - first:
+      213: -212308949108365738
+    second: CLOUD1_33
+  - first:
+      213: 869136395185901013
+    second: CLOUD1_34
+  - first:
+      213: -7133977988929405616
+    second: CLOUD1_35
+  - first:
+      213: -5384035614392498768
+    second: CLOUD1_36
+  - first:
+      213: -8212186408973316145
+    second: CLOUD1_37
+  - first:
+      213: 7876761011769888658
+    second: CLOUD1_38
+  - first:
+      213: -195973601085785650
+    second: CLOUD1_39
+  - first:
+      213: -91262462742120149
+    second: CLOUD1_40
+  - first:
+      213: -1327651218218474863
+    second: CLOUD1_41
+  - first:
+      213: 2876034956051229476
+    second: CLOUD1_42
+  - first:
+      213: 2936887550023957986
+    second: CLOUD1_43
+  - first:
+      213: 570491602630650465
+    second: CLOUD1_44
+  - first:
+      213: 9017264859798147897
+    second: CLOUD1_45
+  - first:
+      213: 347346884198728738
+    second: CLOUD1_46
+  - first:
+      213: 4657021985795393083
+    second: CLOUD1_47
+  - first:
+      213: 2827672056690824914
+    second: CLOUD1_48
+  - first:
+      213: 8540884883551010801
+    second: CLOUD1_49
+  - first:
+      213: 231599894327304802
+    second: CLOUD1_50
+  - first:
+      213: -5007217183145844338
+    second: CLOUD1_51
+  - first:
+      213: 4286581687340023475
+    second: CLOUD1_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 800
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CLOUD1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 679
+        width: 87
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c326981c25810ba10800000000000000
+      internalID: 1923063784600592956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_1
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 735
+        width: 96
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecf22565b36beeb0800000000000000
+      internalID: -4689544956239217435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_2
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 735
+        width: 6
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f08b2efb2825db0800000000000000
+      internalID: -4804634091796820211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_3
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 749
+        width: 136
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8cb8f2cd9d89850800000000000000
+      internalID: 6384092011511400701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_4
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 776
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152120c8899afdb70800000000000000
+      internalID: 8926039459120681553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_5
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 727
+        width: 9
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbac5fffb6e9eebd0800000000000000
+      internalID: -2598965748253209924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1925
+        height: 764
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790bfe52b7752fdb0800000000000000
+      internalID: -4759645669748133737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_7
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 753
+        width: 43
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438400ab63f9655e0800000000000000
+      internalID: -1921173133629306828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_8
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 755
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1665e6790c76d5a10800000000000000
+      internalID: 1899788694692189793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_9
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 759
+        width: 51
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719466bab4d559dd0800000000000000
+      internalID: -2479973440218052329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_10
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 751
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2821a4cbbee2f5a60800000000000000
+      internalID: 7664896680819036802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_11
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 727
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01b3f1671afe5ae0800000000000000
+      internalID: -1558533442689060598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_12
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 729
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51737df8895878270800000000000000
+      internalID: 8252711732474492693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_13
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 716
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f442db0707cd58590800000000000000
+      internalID: -7672484014669880241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_14
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 698
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017ee15cc35de44b0800000000000000
+      internalID: -5454187641717201136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 705
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd36e1e5db20c8df0800000000000000
+      internalID: -176763273023167523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_16
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 711
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315bde2f489113b90800000000000000
+      internalID: -7263996665169857261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_17
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 701
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f646a11e906fcdc10800000000000000
+      internalID: 2079807650230068335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_18
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 689
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24543d203d5abc790800000000000000
+      internalID: -7508725628006087358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_19
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 662
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbabf68f6aa9479c0800000000000000
+      internalID: -3930346532864279876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_20
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 669
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500a972e665ffe740800000000000000
+      internalID: 5183631518361821189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_21
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 657
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9207683ae389010800000000000000
+      internalID: 1195774573122955760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_22
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 614
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06ffc232dbe8f490800000000000000
+      internalID: -7712155073843825137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_23
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 533
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72323dab456dbcd0800000000000000
+      internalID: -2540763239064391046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_24
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 167
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8cec328389537c0800000000000000
+      internalID: -4092197319509882652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_25
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 128
+        width: 51
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4035d8f268a37d620800000000000000
+      internalID: 2798770041431872260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_26
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 153
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfcbd382e47a7290800000000000000
+      internalID: -7891866880789721130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_27
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 151
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fe9acb0825ed290800000000000000
+      internalID: -7863757186467762302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_28
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 124
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73a4dc625a08eaa0800000000000000
+      internalID: -6131639543535459457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_29
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 118
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff154530893b15c0800000000000000
+      internalID: -4243735001054240770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_30
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 128
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60587230ab2c5c3c0800000000000000
+      internalID: -4339848561728977658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_31
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 116
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c892d24fd5a1ce0800000000000000
+      internalID: -1433730228052980622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_32
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 115
+        width: 44
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde2ca8849d33d600800000000000000
+      internalID: 491804492470955740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_33
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 118
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65662c9b22abd0df0800000000000000
+      internalID: -212308949108365738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_34
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 98
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd4b6052facf0c00800000000000000
+      internalID: 869136395185901013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_35
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 96
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d386601d40ffc90800000000000000
+      internalID: -7133977988929405616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_36
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 102
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5451272201845b0800000000000000
+      internalID: -5384035614392498768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_37
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 96
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfcad798f3780e80800000000000000
+      internalID: -8212186408973316145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_38
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 33
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fc0374860ef4d60800000000000000
+      internalID: 7876761011769888658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_39
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 41
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec97de15c03c74df0800000000000000
+      internalID: -195973601085785650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_40
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 33
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29bdee0645cbbef0800000000000000
+      internalID: -91262462742120149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_41
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 33
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1922970504c339de0800000000000000
+      internalID: -1327651218218474863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_42
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 29
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b2a0dfd8ab9e720800000000000000
+      internalID: 2876034956051229476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_43
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 31
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edf17c9aabe1c820800000000000000
+      internalID: 2936887550023957986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_44
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 50
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16aa42a071bcae700800000000000000
+      internalID: 570491602630650465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_45
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 35
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93391ed4d92c32d70800000000000000
+      internalID: 9017264859798147897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_46
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 25
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224018e962602d400800000000000000
+      internalID: 347346884198728738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_47
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 38
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36c48672d011a040800000000000000
+      internalID: 4657021985795393083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_48
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 30
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6da5001c8ed3720800000000000000
+      internalID: 2827672056690824914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_49
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 34
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffbf8fcc81578670800000000000000
+      internalID: 8540884883551010801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_50
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 9
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262a56770eec63300800000000000000
+      internalID: 231599894327304802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_51
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 15
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e812c55508ac28ab0800000000000000
+      internalID: -5007217183145844338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOUD1_52
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3beb896555ffc7b30800000000000000
+      internalID: 4286581687340023475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CLOUD1_0: 1923063784600592956
+      CLOUD1_1: -4689544956239217435
+      CLOUD1_10: 7664896680819036802
+      CLOUD1_11: -1558533442689060598
+      CLOUD1_12: 8252711732474492693
+      CLOUD1_13: -7672484014669880241
+      CLOUD1_14: -5454187641717201136
+      CLOUD1_15: -176763273023167523
+      CLOUD1_16: -7263996665169857261
+      CLOUD1_17: 2079807650230068335
+      CLOUD1_18: -7508725628006087358
+      CLOUD1_19: -3930346532864279876
+      CLOUD1_2: -4804634091796820211
+      CLOUD1_20: 5183631518361821189
+      CLOUD1_21: 1195774573122955760
+      CLOUD1_22: -7712155073843825137
+      CLOUD1_23: -2540763239064391046
+      CLOUD1_24: -4092197319509882652
+      CLOUD1_25: 2798770041431872260
+      CLOUD1_26: -7891866880789721130
+      CLOUD1_27: -7863757186467762302
+      CLOUD1_28: -6131639543535459457
+      CLOUD1_29: -4243735001054240770
+      CLOUD1_3: 6384092011511400701
+      CLOUD1_30: -4339848561728977658
+      CLOUD1_31: -1433730228052980622
+      CLOUD1_32: 491804492470955740
+      CLOUD1_33: -212308949108365738
+      CLOUD1_34: 869136395185901013
+      CLOUD1_35: -7133977988929405616
+      CLOUD1_36: -5384035614392498768
+      CLOUD1_37: -8212186408973316145
+      CLOUD1_38: 7876761011769888658
+      CLOUD1_39: -195973601085785650
+      CLOUD1_4: 8926039459120681553
+      CLOUD1_40: -91262462742120149
+      CLOUD1_41: -1327651218218474863
+      CLOUD1_42: 2876034956051229476
+      CLOUD1_43: 2936887550023957986
+      CLOUD1_44: 570491602630650465
+      CLOUD1_45: 9017264859798147897
+      CLOUD1_46: 347346884198728738
+      CLOUD1_47: 4657021985795393083
+      CLOUD1_48: 2827672056690824914
+      CLOUD1_49: 8540884883551010801
+      CLOUD1_5: -2598965748253209924
+      CLOUD1_50: 231599894327304802
+      CLOUD1_51: -5007217183145844338
+      CLOUD1_52: 4286581687340023475
+      CLOUD1_6: -4759645669748133737
+      CLOUD1_7: -1921173133629306828
+      CLOUD1_8: 1899788694692189793
+      CLOUD1_9: -2479973440218052329
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
