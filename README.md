@@ -70,6 +70,8 @@ PlayerController.cs 讀取左右方向鍵，依方向將 localScale.x 切換為 
 
 我用叮特里的像素圖製作 Walk，將四個影格排入時間軸，並用 Animator 管理 Idle、Walk 與 Jump。調整步伐時，我會比較相鄰影格的腳底位置，減少切換圖片時的晃動。
 
+本次作業參考課堂教材中 cat_walk1 至 cat_walk3 的逐格動畫製作方式，將原本的貓咪素材替換為符合遊戲主題的叮特里像素角色。使用三張不同的角色圖片排列成四個動畫影格，將 Samples 設定為 5，建立循環播放的 Walk Animation Clip，並透過 Animator Controller 管理 Idle、Walk 與 Jump 三種動畫狀態，使角色能依照目前的操作狀態切換對應動畫。
+
 ![圖 7　Walk 動畫時間軸上的四個連續影格。](Screenshots/Wish07.png)
 
 *圖 7　Walk 動畫時間軸上的四個連續影格。*
@@ -121,11 +123,11 @@ PlayerController.cs 讀取左右方向鍵，依方向將 localScale.x 切換為 
 | StartMenuController.cs | 回應 START、HOW TO PLAY、BACK 與 EXIT，控制說明視窗及場景載入。 |
 | PlayerController.cs | 讀取方向鍵與空白鍵，控制翻轉及跳躍，並在進入終點觸發區時切換場景。 |
 | Player 的 Animator | 依照角色動作切換 Idle、Walk 與 Jump，待機時穿插眨眼影格。 |
-| Main Camera | 依玩家上升高度更新相機的 Y 座標，讓玩家能看見上方的落腳點。 |
+| CameraController.cs | 依玩家上升高度更新相機的 Y 座標，讓玩家能看見上方的落腳點。 |
 | Platforms | 管理一般雲朵與 Wichu_Move、Wichu_Bounce、Wichu_Disappear 三種特殊平台。 |
-| Member 與 Canvas | 處理成員泡泡的收集狀態，將目前收集數量顯示在畫面左上角。 |
+| MemberManager.cs、MemberCollectible.cs | 處理成員泡泡的收集狀態，將目前收集數量顯示在畫面左上角。 |
 | ClearController.cs | 依收集數量呈現結算文字，接收點擊後載入 Game。 |
-| 背景音樂物件 | 跨場景保留播放進度，進入或離開 ClearScene 時調整音量。 |
+| MusicManager.cs | 跨場景保留播放進度，進入或離開 ClearScene 時調整音量。 |
 
 ## 九、問題排除與製作心得
 
@@ -147,6 +149,8 @@ PlayerController.cs 讀取左右方向鍵，依方向將 localScale.x 切換為 
 
 
 ## 十、執行成果與繳交資訊
+
+本次成功完成雲朵跳躍遊戲的完整操作流程，玩家可以從開始畫面進入遊戲，透過左右移動與跳躍逐層向上挑戰，收集六位 WISH 成員並抵達終點旗幟。成功通關後，畫面會顯示本次收集成果，點擊任意位置即可重新開始遊戲。
 
 | 項目 | 內容 |
 | --- | --- |
